@@ -237,14 +237,6 @@ function renderDecks(filterQuery = '') {
     });
   });
 
-  grid.querySelectorAll('[data-action="rain-deck"]').forEach(btn => {
-    btn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      closeAllMenus();
-      window.location.href = `/kanji-game?deckId=${encodeURIComponent(btn.dataset.id)}`;
-    });
-  });
-
   grid.querySelectorAll('[data-action="edit-deck"]').forEach(btn => {
     btn.addEventListener('click', (e) => {
       e.stopPropagation();
