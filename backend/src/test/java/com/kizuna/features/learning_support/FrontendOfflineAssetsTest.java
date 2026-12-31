@@ -46,5 +46,12 @@ class FrontendOfflineAssetsTest {
         assertThat(mainJs)
                 .doesNotContain("./api.js")
                 .doesNotContain("./learning-tools-access.js");
+
+        assertThat(Files.readString(frontendDir.resolve("pages/kanji-dictionary/kanji-dictionary.js")))
+                .doesNotContain("href=\"/shodo");
+        assertThat(Files.readString(frontendDir.resolve("pages/flashcards-study/flashcards-study.js")))
+                .doesNotContain("/shodo?char=");
+        assertThat(Files.readString(frontendDir.resolve("pages/grammar/grammar.js")))
+                .doesNotContain("/ai-writing?");
     }
 }

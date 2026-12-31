@@ -20,6 +20,9 @@ spring:
   web:
     resources:
       static-locations: file:../frontend/,file:./frontend/,classpath:/static/
+      cache:
+        cachecontrol:
+          no-cache: true
 
 server:
   port: ${SERVER_PORT:8080}

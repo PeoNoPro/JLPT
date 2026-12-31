@@ -514,14 +514,6 @@ function renderLearnerGrid(items) {
           <span class="material-symbols-outlined text-[16px] text-[#006194]" aria-hidden="true">bookmark_add</span>
           <span>Lưu Thẻ</span>
         </button>
-        <a href="/shodo?char=${encodeURIComponent(k.kanjiChar)}" data-spa-link 
-           data-action="open-shodo"
-           data-idx="${idx}"
-           class="ls-touch-target flex-1 py-1.5 px-2 rounded-lg text-xs font-semibold bg-[#FFE5EC] hover:bg-[#FCE7F3] border border-[#FBCFE8] text-[#831843] flex items-center justify-center gap-1 no-underline transition active:scale-95 cursor-pointer"
-           title="Luyện viết chữ này trên Canvas Shodo">
-          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">edit</span>
-          <span>Luyện viết</span>
-        </a>
       </div>
     </div>
   `).join('');

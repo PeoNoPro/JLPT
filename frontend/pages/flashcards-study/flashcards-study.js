@@ -243,16 +243,9 @@ function renderCard() {
     }
   }
 
-  // Nút Shodo Canvas: chỉ xuất hiện khi mặt trước đúng là 1 chữ Kanji đơn lẻ
-  const isKanji = typeof frontText === 'string' && frontText.trim().length === 1 && /[\u4e00-\u9faf]/.test(frontText.trim());
   const shodoBtn = document.getElementById('btnStudyPracticeShodo');
   if (shodoBtn) {
-    if (isKanji) {
-      shodoBtn.classList.remove('hidden');
-      shodoBtn.href = `/shodo?char=${encodeURIComponent(frontText.trim())}`;
-    } else {
-      shodoBtn.classList.add('hidden');
-    }
+    shodoBtn.classList.add('hidden');
   }
 }
 
