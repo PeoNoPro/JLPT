@@ -36,7 +36,15 @@ class FrontendOfflineAssetsTest {
                     .doesNotContain("cdn.tailwindcss.com")
                     .doesNotContain("cdn.jsdelivr.net")
                     .doesNotContain("unpkg.com")
-                    .doesNotContain("fonts.googleapis.com");
+                    .doesNotContain("fonts.googleapis.com")
+                    .doesNotContain("learner-layout.js")
+                    .doesNotContain("kanjiStrokePlayer.js")
+                    .doesNotContain("handwriting-search.js");
         }
+
+        String mainJs = Files.readString(frontendDir.resolve("js/main.js"));
+        assertThat(mainJs)
+                .doesNotContain("./api.js")
+                .doesNotContain("./learning-tools-access.js");
     }
 }
